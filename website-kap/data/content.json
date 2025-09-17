@@ -1,0 +1,196 @@
+ {
+    "site_settings": {
+        "title": "KAP DR. KARSAM CPA & PARTNER - Akuntan Publik Profesional",
+        "description": "KAP DR. KARSAM CPA & PARTNER adalah Kantor Akuntan Publik terpercaya di Bandung. Kami menyediakan jasa audit laporan keuangan, konsultasi, dan perpajakan.",
+        "keywords": "kantor akuntan publik, kap bandung, jasa audit, jasa perpajakan, konsultan pajak, laporan keuangan, atestasi, review keuangan",
+        "logo_header_url": "https://placehold.co/180x50/00224D/FFFFFF?text=KAP+DR.+KARSAM",
+        "logo_footer_url": "https://placehold.co/180x50/FFFFFF/00224D?text=KAP+DR.+KARSAM",
+        "favicon_url": "https://placehold.co/32x32/0056b3/FFFFFF?text=K"
+    },
+    "navigation": [
+        {
+            "text": "Layanan",
+            "url": "#layanan"
+        },
+        {
+            "text": "Industri",
+            "url": "#industri"
+        },
+        {
+            "text": "Tentang",
+            "url": "#tentang"
+        },
+        {
+            "text": "Tim Kami",
+            "url": "#tim"
+        },
+        {
+            "text": "Klien",
+            "url": "#testimoni"
+        },
+        {
+            "text": "Kontak",
+            "url": "#kontak-info"
+        }
+    ],
+    "hero": {
+        "title": "Partner Akuntan Publik Terbaik & Terpercaya",
+        "description": "Visi kami adalah menjadi Kantor Akuntan Publik yang terbaik dan terpercaya pada tahun 2025 dengan memberikan pelayanan prima dan menjunjung tinggi kode etik.",
+        "button_text": "Konsultasi Sekarang"
+    },
+    "services": [
+        {
+            "icon": "fas fa-stamp",
+            "title": "Audit Laporan Keuangan",
+            "description": "Memberikan pernyataan pendapat mengenai kewajaran laporan keuangan suatu entitas ekonomi sesuai dengan prinsip akuntansi yang berlaku umum."
+        },
+        {
+            "icon": "fas fa-search-dollar",
+            "title": "Audit Khusus",
+            "description": "Audit atas akun atau pos laporan keuangan tertentu, dilaksanakan dengan prosedur yang disepakati bersama untuk tujuan spesifik."
+        },
+        {
+            "icon": "fas fa-file-signature",
+            "title": "Jasa Atestasi",
+            "description": "Menerbitkan laporan berisi kesimpulan tentang keandalan suatu pernyataan tertulis yang menjadi tanggung jawab pihak lain."
+        },
+        {
+            "icon": "fas fa-file-import",
+            "title": "Review Laporan Keuangan",
+            "description": "Memberikan keyakinan terbatas bahwa tidak ada modifikasi material yang harus dilakukan pada laporan keuangan agar sesuai standar."
+        },
+        {
+            "icon": "fas fa-book-open",
+            "title": "Kompilasi Laporan Keuangan",
+            "description": "Menyajikan laporan keuangan berdasarkan catatan dan data dari manajemen tanpa memberikan keyakinan (assurance) apapun."
+        },
+        {
+            "icon": "fas fa-sitemap",
+            "title": "Penyusunan Sistem Akuntansi",
+            "description": "Membangun sistem dan prosedur akuntansi yang efektif untuk menjamin keamanan aset dan kelancaran kebijakan perusahaan."
+        },
+        {
+            "icon": "fas fa-hands-helping",
+            "title": "Jasa Konsultasi Manajemen",
+            "description": "Memberikan nasihat ahli untuk pertumbuhan bisnis, termasuk dalam proses merger, akuisisi, dan peningkatan kinerja operasional."
+        },
+        {
+            "icon": "fas fa-file-invoice-dollar",
+            "title": "Jasa Perpajakan",
+            "description": "Solusi lengkap meliputi konsultasi, perencanaan pajak (tax planning), review kewajiban pajak, hingga pengisian SPT tahunan."
+        },
+        {
+            "icon": "fas fa-folder-plus",
+            "title": "Jasa Administrasi",
+            "description": "Membantu pembuatan buku-buku dan catatan yang diperlukan perusahaan serta membimbing proses pembukuan secara akurat."
+        },
+        {
+            "icon": "fas fa-lightbulb",
+            "title": "Studi Kelayakan Proyek",
+            "description": "Menganalisis dan mengevaluasi rencana proyek dari berbagai aspek untuk memberikan rekomendasi kelayakan investasi yang komprehensif."
+        }
+    ],
+    "industries": [
+        {
+            "icon": "fas fa-building-columns",
+            "title": "BUMN & Pemerintahan",
+            "description": "Berpengalaman menangani audit BUMN/BUMD, instansi pemerintah, dan proyek-proyek kementerian."
+        },
+        {
+            "icon": "fas fa-industry",
+            "title": "Perusahaan Swasta",
+            "description": "Memberikan layanan komprehensif untuk perusahaan di berbagai bidang usaha, termasuk yang sudah go-public."
+        },
+        {
+            "icon": "fas fa-hand-holding-heart",
+            "title": "Organisasi Nirlaba & Yayasan",
+            "description": "Memastikan transparansi dan akuntabilitas keuangan untuk yayasan dan Lembaga Swadaya Masyarakat (LSM)."
+        }
+    ],
+    "about": {
+        "title": "Tentang KAP DR. KARSAM CPA & PARTNER",
+        "lead": "Didukung oleh tim yang profesional dan berpengalaman, kami berkomitmen menjadi partner terpercaya Anda.",
+        "paragraph": "Kantor Akuntan Publik \"Dr. Karsam CPA\" secara resmi beroperasi pada <strong>3 Januari 2022</strong> berdasarkan Keputusan Menteri Keuangan Nomor 13/KM.1/2022. Kami terdaftar di Institut Akuntan Publik Indonesia (IAPI) dan Ikatan Akuntan Indonesia (IAI), siap memberikan pelayanan prima sesuai standar etika profesi tertinggi."
+    },
+    "team": [
+        {
+            "image_url": "https://placehold.co/300x300/00224D/FFFFFF?text=Dr.+Karsam",
+            "name": "Dr. Karsam, S.E., M.Ak., CPA.",
+            "position": "Managing Partner"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Aam+R",
+            "name": "Aam Rahmani, S.E., Ak., CA., M.Ak.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Deli+P",
+            "name": "Deli Panca Mustika, S.E.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Agnes+K",
+            "name": "Agnes Karunia S.P., S.Ak., M.Ak.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Erfan+E",
+            "name": "Erfan Erfiansyah, S.E., M.Ak.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Agus+B",
+            "name": "Agus Bagianto, S.E., M.Ak., M.M.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Verawaty",
+            "name": "Verawaty, S.E., M.Ak., Ak.",
+            "position": "Supervisor"
+        },
+        {
+            "image_url": "https://placehold.co/300x300/e8e8e8/333?text=Dr.+Syahril",
+            "name": "Dr. Syahril, M.M.",
+            "position": "Supervisor"
+        }
+    ],
+    "clients": [
+        {
+            "image_url": "https://placehold.co/60x60/d1d1d1/333?text=E",
+            "name": "PT Multidaya Teknologi Nusantara (eFishery)",
+            "title": "Klien Audit Keuangan",
+            "quote": "Tim KAP Dr. Karsam sangat membantu kami dalam menangani masalah perpajakan yang rumit. Penjelasan mereka mudah dipahami dan sangat solutif."
+        },
+        {
+            "image_url": "https://placehold.co/60x60/c0c0c0/333?text=D",
+            "name": "RSUDTNI AD Dustira - Cimahi",
+            "title": "Klien Audit Keuangan",
+            "quote": "Audit yang dilakukan sangat teliti dan detail. Kami merasa lebih percaya diri dengan laporan keuangan kami setelah diaudit oleh tim KAP Dr. Karsam."
+        },
+        {
+            "image_url": "https://placehold.co/60x60/b0b0b0/333?text=B",
+            "name": "Badan Riset dan Inovasi Nasional (BRIN)",
+            "title": "Klien Audit Keuangan",
+            "quote": "Komitmen dan profesionalisme yang tinggi dalam setiap layanan yang diberikan. Kami sangat puas dengan hasilnya dan merekomendasikan jasa mereka."
+        },
+        {
+            "image_url": "https://placehold.co/60x60/a0a0a0/333?text=DT",
+            "name": "Yayasan Darut Tauhid - Bandung",
+            "title": "Klien Audit Keuangan",
+            "quote": "Sangat membantu dalam memastikan akuntabilitas dan transparansi keuangan yayasan kami. Terima kasih atas kerja keras dan dedikasinya."
+        },
+        {
+            "image_url": "https://placehold.co/60x60/e8e8e8/333?text=R",
+            "name": "PT Rajaland Sukses Property",
+            "title": "Klien Audit Keuangan",
+            "quote": "Pelayanan yang sangat profesional dan responsif. Laporan keuangan kami menjadi jauh lebih rapi dan terstruktur. Sangat direkomendasikan!"
+        }
+    ],
+    "contact": {
+        "address": "Jl. Fisioterapi No. 69, Sekejati, Buahbatu, Kota Bandung, Jawa Barat",
+        "email": "kap.drksunaryo@gmail.com",
+        "phone": "+62 851-5886-8626",
+        "whatsapp": "6285158868626",
+        "instagram": "https://instagram.com/kapdrkarsamcpa_partner"
+    }
+}

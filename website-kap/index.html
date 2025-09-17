@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- PENYEMPURNAAN SEO: Judul yang lebih spesifik dan kaya kata kunci -->
+    <title>KAP DR. KARSAM CPA & PARTNER - Kantor Akuntan Publik Profesional di Bandung</title>
+
+    <!-- PENYEMPURNAAN SEO: Meta Tags yang diisi dari Company Profile -->
+    <meta name="description" content="KAP DR. KARSAM CPA & PARTNER, Kantor Akuntan Publik terpercaya di Bandung. Kami menyediakan jasa audit laporan keuangan, konsultasi, dan perpajakan dengan menjunjung tinggi kode etik.">
+    <meta name="keywords" content="kantor akuntan publik bandung, KAP Dr. Karsam, jasa audit, jasa perpajakan, konsultan pajak, laporan keuangan, atestasi, review keuangan, kompilasi laporan, studi kelayakan">
+    <meta name="author" content="KAP DR. KARSAM CPA & PARTNER">
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- KODE CSS DISATUKAN DI SINI -->
+    <style>
+        /* ================= GLOBAL & DESAIN BARU ================= */
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #003d7e;
+            --accent-color: #4dabf7;
+            --dark-blue: #00224D;
+            --light-gray: #f9fafb;
+            --text-color: #333;
+            --text-light: #666;
+            --white: #fff;
+            --border-radius: 12px;
+            --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { width: 90%; max-width: 1140px; margin: 0 auto; padding: 0 15px; }
+        h1, h2, h3, h4 { font-weight: 700; }
+        h1 { font-size: 3.5rem; line-height: 1.2; }
+        h2 { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+        section { padding: 5rem 0; overflow-x: hidden; }
+        a { text-decoration: none; color: var(--primary-color); transition: color 0.3s; }
+        a:hover { color: var(--accent-color); }
+        * { box-sizing: border-box; }
+
+        /* ================= UTILITY ================= */
+        .hidden { display: none !important; }
+
+        /* ================= NAVBAR MODERN (UPDATE) ================= */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: background-color 0.3s;
+        }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--dark-blue);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+        .main-nav ul { margin: 0; padding: 0; list-style: none; display: flex; align-items: center; }
+        .main-nav ul li { position: relative; margin: 0 1.5rem; } /* Spasi diperlebar */
+        .main-nav ul li a { 
+            color: var(--dark-blue); 
+            font-weight: 500; /* Font lebih tipis */
+            padding: 10px 5px; 
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+            transition: color 0.3s; 
+            cursor: pointer; 
+            user-select: none;
+            letter-spacing: 0.5px; /* Spasi antar huruf */
+        }
+        .main-nav ul li a:hover { color: var(--primary-color); }
+        .main-nav ul li a .fa-chevron-down { font-size: 0.7em; transition: transform 0.3s; }
+        .main-nav ul li a.open .fa-chevron-down { transform: rotate(180deg); }
+        .submenu {
+            display: none; position: absolute; top: calc(100% + 15px); left: 50%;
+            transform: translateX(-50%) translateY(10px); background-color: var(--white); box-shadow: var(--shadow-md);
+            border-radius: var(--border-radius); list-style: none; margin: 0; padding: 10px 0;
+            width: 280px; z-index: 1001; opacity: 0; visibility: hidden;
+            transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+        }
+        .submenu.open { display: block; opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+        .submenu li a { padding: 12px 20px; font-weight: 500; display: block; color: var(--text-color); }
+        .submenu li a:hover { background-color: var(--light-gray); color: var(--primary-color); }
+        
+        .menu-toggle {
+            display: none;
+            width: 28px;
+            height: 22px;
+            border: 2px solid var(--dark-blue);
+            border-radius: 3px;
+            background: transparent;
+            cursor: pointer;
+            padding: 0;
+        }
+
+
+        /* ================= HERO SECTION DINAMIS ================= */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-color) 100%);
+            color: var(--white);
+            padding: 7rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-content { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-weight: 700; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2.5rem; opacity: 0.9; font-weight: 400; text-align: justify;}
+        .cta-button {
+            background: var(--white);
+            color: var(--primary-color);
+            padding: 1rem 2.5rem;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.3);
+            display: inline-block;
+        }
+        .cta-button:hover { background-color: var(--accent-color); color: var(--white); transform: translateY(-3px); box-shadow: 0 8px 20px rgba(77, 171, 247, 0.4); }
+        .hero-bg-shape {
+            position: absolute; content: ''; width: 500px; height: 500px;
+            background: rgba(255, 255, 255, 0.05); border-radius: 50%;
+            bottom: -250px; right: -150px;
+            pointer-events: none;
+        }
+
+        /* ================= KARTU FITUR & SLIDER LAYANAN (BARU) ================= */
+        .services, .industries { background-color: var(--light-gray); }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        /* Gaya untuk kartu, baik di grid maupun di slider */
+        .feature-card {
+            background: var(--white); padding: 2.5rem 2rem; border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm); text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease; border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+        }
+        .feature-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-md); }
+        .feature-card .icon-wrapper {
+            width: 70px; height: 70px; margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--white); border-radius: 50%; display: flex;
+            justify-content: center; align-items: center; font-size: 2rem;
+        }
+        /* PERBAIKAN SIMETRI: Menambahkan min-height pada judul kartu */
+        .feature-card h3 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.25rem;
+            min-height: 3.2em; /* Memastikan ruang untuk 2 baris teks */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .feature-card p { color: var(--text-light); text-align: justify; flex-grow: 1; }
+
+        /* Struktur Slider Layanan */
+        .service-slider-wrapper { position: relative; max-width: 1100px; margin: 0 auto; }
+        .service-slider-container { overflow: hidden; }
+        .service-slider { display: flex; gap: 2%; }
+        .service-slider .feature-card { flex: 0 0 32%; } /* 3 kartu di desktop */
+
+        /* ================= BAGIAN TENTANG KAMI ================= */
+        .about-container { display: flex; align-items: center; gap: 4rem; }
+        .about-image { flex: 1; }
+        
+        .image-placeholder {
+            width: 100%;
+            padding-top: 100%; /* Membuat rasio 1:1 */
+            position: relative;
+            background-color: var(--primary-color);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+        .image-placeholder span {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 1rem;
+        }
+
+        .about-text { flex: 1; text-align: left; }
+        .about-text h2 { text-align: left; margin-bottom: 1.5rem; }
+        .about-text .lead { font-size: 1.1rem; color: var(--text-light); }
+        .about-text p { text-align: justify; }
+
+        /* ================= BAGIAN TIM (PERBAIKAN SIMETRI) ================= */
+        .team-section { background-color: var(--white); }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .team-card {
+            background: var(--white); border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm); text-align: center;
+            overflow: hidden; transition: transform 0.3s, box-shadow 0.3s;
+            display: flex; 
+            flex-direction: column; 
+        }
+        .team-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-md); }
+        .team-image { height: 280px; }
+        .team-image img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+        .team-info { 
+            padding: 1.5rem;
+            display: flex; 
+            flex-direction: column; 
+            flex-grow: 1; 
+        }
+        
+        .team-info h3 {
+            margin: 0 0 0.25rem 0;
+            font-size: 1.2rem;
+            min-height: 5rem; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .team-info p {
+            margin: 0 0 1rem 0;
+            color: var(--primary-color);
+            font-weight: 600;
+            min-height: 2rem;
+        }
+        .team-socials { 
+            display: flex; 
+            justify-content: center; 
+            gap: 1rem;
+            margin-top: auto; 
+        }
+        .team-socials a {
+            width: 40px; height: 40px; display: flex; justify-content: center;
+            align-items: center; background-color: var(--light-gray);
+            color: var(--text-light); border-radius: 50%; font-size: 1rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .team-socials a:hover { background-color: var(--primary-color); color: var(--white); }
+
+        /* ================= BAGIAN TESTIMONI (PERBAIKAN SIMETRI & SLIDER) ================= */
+        .testimonials { background-color: var(--light-gray); }
+        .testimonial-slider-wrapper {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .testimonial-slider-container {
+            overflow: hidden;
+        }
+        .testimonial-slider {
+            display: flex;
+            gap: 2%; /* Jarak antar kartu */
+        }
+        .testimonial-card {
+            flex: 0 0 49%; /* Menampilkan 2 kartu sekaligus */
+            background: var(--white); padding: 2.5rem; border-radius: var(--border-radius);
+            border: 1px solid #eee;
+            display: flex; /* Tambahan untuk simetri */
+            flex-direction: column; /* Tambahan untuk simetri */
+        }
+        .testimonial-card .quote-icon { font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem; }
+        .testimonial-card blockquote { 
+            font-style: italic; color: var(--text-light); margin: 0 0 1.5rem 0; 
+            padding: 0; font-size: 1.05rem; border: none; text-align: justify;
+            flex-grow: 1; /* Tambahan untuk simetri */
+        }
+        .testimonial-author { display: flex; align-items: center; gap: 15px; }
+        .testimonial-author img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
+        .author-info h4 { 
+            margin: 0 0 5px 0; font-size: 1rem;
+            min-height: 3.5rem; /* Tambahan untuk simetri */
+            display: flex; /* Tambahan untuk simetri */
+            align-items: center; /* Tambahan untuk simetri */
+        }
+        .author-info p { margin: 0; font-size: 0.9rem; color: #777; }
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid #eee;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            z-index: 10;
+            transition: all 0.3s;
+        }
+        .slider-btn:hover { background-color: var(--primary-color); color: var(--white); }
+        .slider-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+        .prev-btn { left: -25px; }
+        .next-btn { right: -25px; }
+
+        /* ================= BAGIAN KONTAK DETAIL ================= */
+        .contact-section { background-color: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .contact-card {
+            background-color: var(--light-gray); padding: 2.5rem; border-radius: var(--border-radius);
+            text-align: center;
+        }
+        .contact-card i { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; }
+        .contact-card h3 { margin-bottom: 0.5rem; }
+        .contact-card p { color: var(--text-light); }
+
+        /* ================= PETA LOKASI ================= */
+        .location-map { padding: 0; }
+        .map-container { border-radius: 0; overflow: hidden; }
+
+        /* ================= ANIMASI SCROLL ================= */
+        .animate-on-scroll { opacity: 0; transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .animate-on-scroll.fade-up { transform: translateY(40px); }
+        .animate-on-scroll.fade-left { transform: translateX(40px); }
+        .animate-on-scroll.fade-right { transform: translateX(-40px); }
+        .animate-on-scroll.is-visible { opacity: 1; transform: translate(0, 0); }
+
+        /* ================= FOOTER BARU ================= */
+        .site-footer { background-color: var(--dark-blue); color: #ccc; padding-top: 4rem; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+        .footer-logo { height: 50px; margin-bottom: 1rem; }
+        .footer-about p { margin-bottom: 1.5rem; max-width: 350px; }
+        .footer-socials { display: flex; gap: 10px; }
+        .social-icon {
+            display: flex; justify-content: center; align-items: center; width: 40px; height: 40px;
+            background-color: rgba(255, 255, 255, 0.1); color: var(--white); border: none;
+            border-radius: 50%; font-size: 1.1rem; cursor: pointer; transition: all 0.3s;
+        }
+        .social-icon:hover { background-color: var(--primary-color); transform: scale(1.1); }
+        .footer-links h4, .footer-contact h4 { font-size: 1.2rem; color: var(--white); margin-bottom: 1.5rem; }
+        .footer-links ul { list-style: none; padding: 0; }
+        .footer-links ul li { margin-bottom: 0.8rem; }
+        .footer-links ul li a { color: #ccc; }
+        .footer-links ul li a:hover { color: var(--white); padding-left: 5px; }
+        .footer-contact p { display: flex; align-items: center; gap: 10px; margin-bottom: 0.8rem; }
+        .footer-contact p i { color: var(--accent-color); }
+        .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: center; padding: 1.5rem 0; }
+        .footer-bottom p { margin: 0; font-size: 0.9rem; }
+
+        /* ================= TOMBOL BACK-TO-TOP ================= */
+        .back-to-top-btn {
+            position: fixed; bottom: 20px; right: 20px;
+            width: 50px; height: 50px; background: var(--primary-color);
+            color: var(--white); border: none; border-radius: 50%;
+            font-size: 1.5rem; cursor: pointer; display: flex;
+            justify-content: center; align-items: center;
+            box-shadow: var(--shadow-md); z-index: 1000;
+            opacity: 0; visibility: hidden; transform: translateY(20px);
+            transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+        }
+        .back-to-top-btn.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+        .back-to-top-btn:hover { background-color: var(--accent-color); }
+
+        /* ================= POP-UP WHATSAPP ================= */
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); z-index: 2000; display: flex; justify-content: center; align-items: center; }
+        .modal-content { background-color: #fff; padding: 30px 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); width: 90%; max-width: 450px; text-align: center; position: relative; }
+        .modal-close-btn { position: absolute; top: 10px; right: 15px; background: none; border: none; font-size: 2rem; color: #aaa; cursor: pointer; }
+        .modal-content h3 { font-size: 1.8rem; margin-bottom: 10px; }
+        .modal-content p { color: #666; margin-bottom: 25px; }
+        .whatsapp-choices { display: flex; flex-direction: column; gap: 15px; }
+        .whatsapp-button { background-color: #25D366; color: #fff; padding: 15px; border-radius: 8px; font-weight: bold; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; gap: 10px; transition: background-color 0.3s; }
+        .whatsapp-button:hover { background-color: #1DAE54; }
+
+        /* --- PENAMBAHAN CSS: Tombol WhatsApp Mengambang --- */
+        .whatsapp-float-button {
+            position: fixed;
+            bottom: 20px; /* Jarak dari bawah */
+            left: 20px;  /* Jarak dari kiri */
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-float-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            animation: none; /* Hentikan animasi saat di-hover */
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 992px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .menu-toggle { display: block; }
+            .main-nav { display: none; position: absolute; top: 100%; left: 0; width: 100%; background-color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+            .main-nav.active { display: block; }
+            .main-nav ul { flex-direction: column; align-items: flex-start; padding: 10px 0; }
+            .main-nav ul li { width: 100%; margin: 0; }
+            .main-nav ul li a { padding: 15px 20px; width: 100%; justify-content: space-between; border-bottom: 1px solid #f0f0f0; }
+            .submenu { position: static; display: none; width: 100%; box-shadow: none; transform: none; padding: 0 0 0 20px; background-color: #f8f9fa; opacity: 1; visibility: visible; border-bottom: 1px solid #f0f0f0; }
+            .submenu.open { display: block; }
+            .about-container { flex-direction: column; }
+            .service-slider .feature-card { flex: 0 0 80%; } /* 1 kartu lebih sedikit di tablet */
+            .testimonial-card { flex: 0 0 100%; } /* Satu kartu di mobile */
+            .prev-btn { left: 10px; }
+            .next-btn { right: 10px; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 576px) {
+            .service-slider .feature-card { flex: 0 0 100%; } /* 1 kartu di mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <!-- UPDATE: Logo menggunakan teks, bukan gambar placeholder -->
+            <a href="index.html" class="logo-text">KAP DR. KARSAM</a>
+            
+            <!-- UPDATE: Ikon menu mobile disederhanakan -->
+            <button class="menu-toggle" aria-label="Buka menu"></button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li class="has-dropdown">
+                        <a href="#layanan">Layanan <i class="fas fa-chevron-down"></i></a>
+                        <!-- UPDATE: Dropdown diperbarui dengan layanan lengkap -->
+                        <ul class="submenu">
+                            <li><a href="#layanan">Audit & Assurance</a></li>
+                            <li><a href="#layanan">Jasa Perpajakan</a></li>
+                            <li><a href="#layanan">Sistem Akuntansi</a></li>
+                            <li><a href="#layanan">Studi Kelayakan</a></li>
+                            <li><a href="#layanan">Konsultasi Manajemen</a></li>
+                            <li><a href="#layanan">Kompilasi & Administrasi</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#industri">Industri</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#tim">Tim Kami</a></li>
+                    <li><a href="#testimoni">Klien</a></li>
+                    <li><a href="#kontak-info">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <!-- PENYEMPURNAAN KONTEN: Menggunakan judul yang lebih kuat -->
+                <h1 class="animate-on-scroll fade-up">Partner Akuntan Publik Terbaik & Terpercaya</h1>
+                <!-- PENYEMPURNAAN KONTEN: Menggunakan Visi dari PDF -->
+                <p class="animate-on-scroll fade-up" data-delay="100">Visi kami adalah menjadi Kantor Akuntan Publik yang terbaik dan terpercaya pada tahun 2025 dengan memberikan pelayanan prima dan menjunjung tinggi kode etik.</p>
+                <a href="#kontak-info" class="cta-button animate-on-scroll fade-up" data-delay="200">Konsultasi Sekarang</a>
+            </div>
+            <div class="hero-bg-shape"></div>
+        </section>
+
+        <section id="layanan" class="services">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-up">Layanan Profesional Kami</h2>
+                <!-- PEROMBAKAN: DARI GRID MENJADI SLIDER -->
+                <div class="service-slider-wrapper animate-on-scroll fade-up" data-delay="100">
+                    <div class="service-slider-container">
+                        <!-- PERBAIKAN BUG: Menambahkan class .slider-content -->
+                        <div class="service-slider slider-content">
+                            <!-- KONTEN BARU: Layanan dipecah menjadi lebih detail -->
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-stamp"></i></div>
+                                <h3>Audit & Assurance</h3>
+                                <p>Memberikan keyakinan atas kewajaran laporan keuangan melalui audit umum, audit khusus, atestasi, dan review sesuai SPAP.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-file-invoice-dollar"></i></div>
+                                <h3>Jasa Perpajakan</h3>
+                                <p>Solusi lengkap meliputi konsultasi, perencanaan pajak (tax planning), review kewajiban pajak, hingga pengisian SPT tahunan.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-sitemap"></i></div>
+                                <h3>Perancangan Sistem Akuntansi</h3>
+                                <p>Membangun sistem dan prosedur akuntansi yang efektif dan efisien untuk menjamin keamanan aset dan kelancaran kebijakan perusahaan.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div>
+                                <h3>Studi Kelayakan Proyek</h3>
+                                <!-- UPDATE: Teks disesuaikan agar lebih simetris saat di-justify -->
+                                <p>Menganalisis dan mengevaluasi rencana proyek dari berbagai aspek untuk memberikan rekomendasi kelayakan investasi yang komprehensif.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-users-cog"></i></div>
+                                <h3>Konsultasi Manajemen</h3>
+                                <p>Memberikan nasihat ahli untuk pertumbuhan bisnis, termasuk dalam proses merger, akuisisi, dan peningkatan kinerja operasional.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon-wrapper"><i class="fas fa-book-open"></i></div>
+                                <h3>Kompilasi & Administrasi</h3>
+                                <p>Menyusun laporan keuangan berdasarkan data dari manajemen serta membantu dalam jasa administrasi dan pembukuan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" aria-label="Geser ke kiri"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn" aria-label="Geser ke kanan"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="industri" class="industries">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-up">Melayani Berbagai Industri</h2>
+                <div class="feature-grid">
+                    <div class="feature-card animate-on-scroll fade-up" data-delay="100">
+                        <div class="icon-wrapper"><i class="fas fa-building-columns"></i></div>
+                        <h3>BUMN & Pemerintahan</h3>
+                        <p>Pengalaman menangani audit BUMN/BUMD, instansi pemerintah, dan proyek-proyek departemen.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll fade-up" data-delay="200">
+                        <div class="icon-wrapper"><i class="fas fa-industry"></i></div>
+                        <h3>Perusahaan Swasta</h3>
+                        <p>Memberikan layanan untuk perusahaan di berbagai bidang usaha, termasuk yang sudah go-public.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll fade-up" data-delay="300">
+                        <div class="icon-wrapper"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h3>Organisasi Nirlaba & Yayasan</h3>
+                        <p>Memastikan transparansi dan akuntabilitas keuangan untuk yayasan dan Lembaga Swadaya Masyarakat (LSM).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="about">
+            <div class="container about-container">
+                <div class="about-image animate-on-scroll fade-right">
+                    <div class="image-placeholder">
+                        <span>KAP DR. KARSAM CPA</span>
+                    </div>
+                </div>
+                <div class="about-text animate-on-scroll fade-left">
+                    <h2>Tentang KAP DR. KARSAM CPA & PARTNER</h2>
+                    <p class="lead">Didukung oleh tim yang profesional dan berpengalaman, kami berkomitmen menjadi partner terpercaya Anda.</p>
+                    <p>Kantor Akuntan Publik "Dr. Karsam CPA" secara resmi beroperasi pada <strong>3 Januari 2022</strong> berdasarkan Keputusan Menteri Keuangan Nomor 13/KM.1/2022. Kami terdaftar di Institut Akuntan Publik Indonesia (IAPI) dan Ikatan Akuntan Indonesia (IAI), siap memberikan pelayanan prima sesuai standar etika profesi tertinggi.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="tim" class="team-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-up">Tim Profesional Kami</h2>
+                <div class="team-grid">
+                    <div class="team-card animate-on-scroll fade-up" data-delay="100">
+                        <div class="team-image">
+                            <img src="https://placehold.co/300x300/e8e8e8/333?text=Dr.+Karsam" alt="Foto Dr. Karsam">
+                        </div>
+                        <div class="team-info">
+                            <h3>Dr. Karsam, S.E., M.Ak., CPA.</h3>
+                            <p>Managing Partner</p>
+                            <div class="team-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="mailto:kap.drksunaryo@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-card animate-on-scroll fade-up" data-delay="200">
+                        <div class="team-image">
+                            <img src="https://placehold.co/300x300/d1d1d1/333?text=Aam+R" alt="Foto Aam Rahmani">
+                        </div>
+                        <div class="team-info">
+                            <h3>Aam Rahmani, S.E., Ak., CA.</h3>
+                            <p>Supervisor</p>
+                            <div class="team-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-card animate-on-scroll fade-up" data-delay="300">
+                        <div class="team-image">
+                            <img src="https://placehold.co/300x300/c0c0c0/333?text=Deli+P" alt="Foto Deli Panca Mustika">
+                        </div>
+                        <div class="team-info">
+                            <h3>Deli Panca Mustika, S.E.</h3>
+                            <p>Supervisor</p>
+                            <div class="team-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimoni" class="testimonials">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-up">Dipercaya oleh Berbagai Klien Ternama</h2>
+                
+                <div class="testimonial-slider-wrapper animate-on-scroll fade-up" data-delay="100">
+                    <div class="testimonial-slider-container">
+                        <!-- PERBAIKAN BUG: Menambahkan class .slider-content -->
+                        <div class="testimonial-slider slider-content">
+                            <div class="testimonial-card">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <blockquote>Pelayanan yang sangat profesional dan responsif. Laporan keuangan kami menjadi jauh lebih rapi dan terstruktur. Sangat direkomendasikan!</blockquote>
+                                <div class="testimonial-author">
+                                    <img src="https://placehold.co/60x60/e8e8e8/333?text=R" alt="Logo PT Rajaland Sukses Property">
+                                    <div class="author-info">
+                                        <h4>PT Rajaland Sukses Property</h4>
+                                        <p>Klien Audit Keuangan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <blockquote>Tim KAP Karsam sangat membantu kami dalam menangani masalah perpajakan yang rumit. Penjelasan mereka mudah dipahami dan solutif.</blockquote>
+                                <div class="testimonial-author">
+                                    <img src="https://placehold.co/60x60/d1d1d1/333?text=M" alt="Logo PT Multidaya Teknologi Nusantara">
+                                    <div class="author-info">
+                                        <h4>PT Multidaya Teknologi Nusantara (eFishery)</h4>
+                                        <p>Klien Audit Keuangan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <blockquote>Audit yang dilakukan sangat teliti dan detail. Kami merasa lebih percaya diri dengan laporan keuangan kami setelah diaudit oleh tim KAP Dr. Karsam.</blockquote>
+                                <div class="testimonial-author">
+                                    <img src="https://placehold.co/60x60/c0c0c0/333?text=D" alt="Logo RSUDTNI AD Dustira">
+                                    <div class="author-info">
+                                        <h4>RSUDTNI AD Dustira - Cimahi</h4>
+                                        <p>Klien Audit Keuangan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <blockquote>Komitmen dan profesionalisme yang tinggi dalam setiap layanan yang diberikan. Kami sangat puas dengan hasilnya.</blockquote>
+                                <div class="testimonial-author">
+                                    <img src="https://placehold.co/60x60/b0b0b0/333?text=B" alt="Logo BRIN">
+                                    <div class="author-info">
+                                        <h4>Badan Riset dan Inovasi Nasional (BRIN)</h4>
+                                        <p>Klien Audit Keuangan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <blockquote>Sangat membantu dalam memastikan akuntabilitas dan transparansi keuangan yayasan kami. Terima kasih atas kerja kerasnya.</blockquote>
+                                <div class="testimonial-author">
+                                    <img src="https://placehold.co/60x60/a0a0a0/333?text=DT" alt="Logo Yayasan Darut Tauhid">
+                                    <div class="author-info">
+                                        <h4>Yayasan Darut Tauhid - Bandung</h4>
+                                        <p>Klien Audit Keuangan</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" aria-label="Geser ke kiri"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn" aria-label="Geser ke kanan"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak-info" class="contact-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-up">Hubungi Kami</h2>
+                <div class="contact-grid">
+                    <!-- PENYEMPURNAAN KONTEN: Data kontak dari PDF -->
+                    <div class="contact-card animate-on-scroll fade-up" data-delay="100">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Alamat Kantor</h3>
+                        <p>Jl. Fisioterapi No. 69, Sekejati, Buahbatu, Kota Bandung, Jawa Barat</p>
+                    </div>
+                    <div class="contact-card animate-on-scroll fade-up" data-delay="200">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Resmi</h3>
+                        <p><a href="mailto:kap.drksunaryo@gmail.com">kap.drksunaryo@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card animate-on-scroll fade-up" data-delay="300">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telepon & WhatsApp</h3>
+                        <p><a href="https://wa.me/6285158868626" target="_blank">+62 851-5886-8626</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lokasi" class="location-map">
+            <div class="map-container animate-on-scroll fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.5954694460144!2d107.67566277499687!3d-6.938883993059886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68ddc0722731ad%3A0x2859188d2a6a5871!2sJl.%20Fisioterapi%2069%2C%2Cipamokolan%2C%20Kec.%20Rancasari%2C%20Kota%20Bandung%2C%20Jawa%20Barat%2040292!5e0!3m2!1sen!2sid!4v1721721245781!5m2!1sen!2sid" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontak" class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo-text" style="color: var(--white);">KAP DR. KARSAM</a>
+                <p style="margin-top: 1rem;">Partner terpercaya Anda dalam jasa akuntansi, perpajakan, dan audit profesional.</p>
+                <div class="footer-socials">
+                    <button id="wa-popup-trigger" class="social-icon" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></button>
+                    <a href="https://instagram.com/kapdrkarsamcpa_partner" target="_blank" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:kap.drksunaryo@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi Cepat</h4>
+                <ul>
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#industri">Industri</a></li>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#tim">Tim Kami</a></li>
+                    <li><a href="#testimoni">Klien</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Jl. Fisioterapi 69, Bandung</p>
+                <p><i class="fas fa-envelope"></i> kap.drksunaryo@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +62 851-5886-8626</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 KAP DR. KARSAM CPA & PARTNER. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Tombol Kembali ke Atas -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- PENAMBAHAN: Tombol WhatsApp Mengambang -->
+    <a href="https://wa.me/6285158868626" target="_blank" class="whatsapp-float-button" aria-label="Hubungi kami di WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal Pop-up untuk Pilihan WhatsApp (Opsional, jika masih perlu) -->
+    <div id="whatsapp-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close-btn" aria-label="Tutup modal">×</button>
+            <h3>Hubungi Kami via WhatsApp</h3>
+            <p>Silakan pilih salah satu admin kami untuk memulai percakapan.</p>
+            <div class="whatsapp-choices">
+                <a href="https://wa.me/6281285908227" target="_blank" class="whatsapp-button"><i class="fab fa-whatsapp"></i><span>Admin 1</span></a>
+                <a href="https://wa.me/6281287927604" target="_blank" class="whatsapp-button"><i class="fab fa-whatsapp"></i><span>Admin 2</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- KODE JAVASCRIPT DISATUKAN DI SINI -->
+    <script>
+        'use strict';
+
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // --- 1. LOGIKA MENU (HAMBURGER & DROPDOWN) ---
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mainNav = document.querySelector('.main-nav');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => mainNav.classList.toggle('active'));
+            }
+            document.querySelectorAll('.has-dropdown > a').forEach(toggle => {
+                toggle.addEventListener('click', event => {
+                    event.preventDefault();
+                    const submenu = toggle.nextElementSibling;
+                    const isCurrentlyOpen = submenu.classList.contains('open');
+                    document.querySelectorAll('.submenu.open').forEach(openSubmenu => {
+                        if (openSubmenu !== submenu) {
+                            openSubmenu.classList.remove('open');
+                            openSubmenu.previousElementSibling.classList.remove('open');
+                        }
+                    });
+                    if (!isCurrentlyOpen) {
+                        submenu.classList.add('open');
+                        toggle.classList.add('open');
+                    } else {
+                        submenu.classList.remove('open');
+                        toggle.classList.remove('open');
+                    }
+                });
+            });
+            document.addEventListener('click', event => {
+                const isClickInsideNav = event.target.closest('.main-nav');
+                const isClickOnToggle = event.target.closest('.has-dropdown > a');
+
+                if (!isClickInsideNav || (isClickInsideNav && !isClickOnToggle)) {
+                    document.querySelectorAll('.submenu.open').forEach(submenu => {
+                        submenu.classList.remove('open');
+                        submenu.previousElementSibling.classList.remove('open');
+                    });
+                }
+            });
+
+            // --- 2. LOGIKA POP-UP WHATSAPP ---
+            const modalTrigger = document.getElementById('wa-popup-trigger');
+            const modalOverlay = document.getElementById('whatsapp-modal');
+            const modalCloseBtn = document.getElementById('modal-close');
+            function openModal() { if (modalOverlay) modalOverlay.classList.remove('hidden'); }
+            function closeModal() { if (modalOverlay) modalOverlay.classList.add('hidden'); }
+            if (modalTrigger && modalOverlay && modalCloseBtn) {
+                modalTrigger.addEventListener('click', openModal);
+                modalCloseBtn.addEventListener('click', closeModal);
+                modalOverlay.addEventListener('click', (event) => { if (event.target === modalOverlay) closeModal(); });
+                document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !modalOverlay.classList.contains('hidden')) closeModal(); });
+            }
+
+            // --- 3. LOGIKA ANIMASI SCROLL DENGAN DELAY ---
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = parseInt(entry.target.dataset.delay) || 0;
+                        setTimeout(() => {
+                            entry.target.classList.add('is-visible');
+                        }, delay);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            animatedElements.forEach(element => {
+                observer.observe(element);
+            });
+
+            // --- 4. LOGIKA TOMBOL KEMBALI KE ATAS (BACK TO TOP) ---
+            const backToTopButton = document.getElementById('back-to-top');
+            if (backToTopButton) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        backToTopButton.classList.add('visible');
+                    } else {
+                        backToTopButton.classList.remove('visible');
+                    }
+                });
+
+                backToTopButton.addEventListener('click', () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+
+            // --- 5. LOGIKA SLIDER GENERIK (UNTUK LAYANAN & TESTIMONI) ---
+            function initializeSlider(wrapperSelector, slidesToScrollDesktop = 3, slidesToScrollTablet = 2, slidesToScrollMobile = 1) {
+                const sliderWrapper = document.querySelector(wrapperSelector);
+                if (!sliderWrapper) return;
+
+                const slider = sliderWrapper.querySelector('.slider-content');
+                if (!slider) return;
+                
+                const prevBtn = sliderWrapper.querySelector('.prev-btn');
+                const nextBtn = sliderWrapper.querySelector('.next-btn');
+                let currentIndex = 0;
+                let autoSlideInterval;
+
+                const slides = slider.children;
+                const totalSlides = slides.length;
+
+                let slidesToScroll;
+                const updateSlidesToScroll = () => {
+                    if (window.innerWidth > 992) slidesToScroll = slidesToScrollDesktop;
+                    else if (window.innerWidth > 576) slidesToScroll = slidesToScrollTablet;
+                    else slidesToScroll = slidesToScrollMobile;
+                };
+                updateSlidesToScroll();
+                
+                if (totalSlides <= slidesToScroll) {
+                    if(prevBtn) prevBtn.style.display = 'none';
+                    if(nextBtn) nextBtn.style.display = 'none';
+                    return;
+                }
+                
+                function updateSlider() {
+                    const slideWidth = slides[0].offsetWidth;
+                    const gap = parseInt(window.getComputedStyle(slider).gap) || 0;
+                    const offset = currentIndex * (slideWidth + gap);
+                    slider.style.transition = 'transform 0.5s ease-in-out';
+                    slider.style.transform = `translateX(-${offset}px)`;
+                }
+
+                function slideNext() {
+                    const maxIndex = totalSlides - slidesToScroll;
+                    currentIndex++;
+                    if (currentIndex > maxIndex) {
+                        setTimeout(() => {
+                            slider.style.transition = 'none';
+                            currentIndex = 0;
+                            updateSlider();
+                        }, 500);
+                    }
+                    updateSlider();
+                }
+
+                function slidePrev() {
+                    const maxIndex = totalSlides - slidesToScroll;
+                    currentIndex--;
+                    if (currentIndex < 0) {
+                        setTimeout(() => {
+                           slider.style.transition = 'none';
+                           currentIndex = maxIndex;
+                           updateSlider();
+                        }, 500);
+                    }
+                    updateSlider();
+                }
+
+                if(nextBtn) nextBtn.addEventListener('click', slideNext);
+                if(prevBtn) prevBtn.addEventListener('click', slidePrev);
+
+                function startAutoSlide() {
+                    stopAutoSlide();
+                    autoSlideInterval = setInterval(slideNext, 5000);
+                }
+
+                function stopAutoSlide() {
+                    clearInterval(autoSlideInterval);
+                }
+
+                sliderWrapper.addEventListener('mouseenter', stopAutoSlide);
+                sliderWrapper.addEventListener('mouseleave', startAutoSlide);
+
+                window.addEventListener('resize', () => {
+                    updateSlidesToScroll();
+                    updateSlider();
+                });
+
+                updateSlider();
+                startAutoSlide();
+            }
+
+            // Inisialisasi Slider Layanan
+            initializeSlider('.service-slider-wrapper', 3, 1.2, 1);
+
+            // Inisialisasi Slider Testimoni
+            initializeSlider('.testimonial-slider-wrapper', 2, 1, 1);
+
+        });
+    </script>
+</body>
+</html>
+

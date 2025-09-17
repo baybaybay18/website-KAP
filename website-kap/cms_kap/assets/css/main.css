@@ -1,0 +1,43 @@
+/* Mengambil semua styling dari blueprint HTML sebelumnya dan menjadikannya terpusat */
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --secondary-color: #f3f4f6;
+    --sidebar-bg: #111827;
+    --sidebar-text: #d1d5db;
+    --sidebar-text-hover: #ffffff;
+    --sidebar-active-bg: #1f2937;
+    --text-color: #1f2937;
+    --text-muted: #6b7280;
+    --border-color: #e5e7eb;
+    --white: #ffffff;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+/* Layout Utama */
+.admin-layout { display: flex; }
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    margin-left: 260px; /* Lebar sidebar */
+    transition: margin-left 0.3s ease;
+}
+
+.page-content-wrapper { padding: 2rem; overflow-y: auto; flex-grow: 1; }
+
+/* Styles lainnya dari blueprint ... */
+/* (Termasuk style untuk card, form, button, dll.) */
